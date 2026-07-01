@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,700;1,400&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loading">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-ring ring2"></div>
+      <div class="loader-cake">🎂</div>
+      <p class="loader-text">Menyiapkan kejutan spesial...</p>
+    </div>
+  </div>
+
+  <audio id="music" loop>
+    <source src="musik.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div class="music-btn" id="musicBtn" title="Play/Pause musik">
+    <span class="music-icon">♪</span>
+  </div>
+
+  <div class="page-dots" id="pageDots"></div>
+  <button class="nav-arrow nav-prev" id="navPrev" aria-label="Halaman sebelumnya">‹</button>
+  <button class="nav-arrow nav-next" id="navNext" aria-label="Halaman berikutnya">›</button>
+
+  <section class="page active" id="page1">
+    <div class="hero-bg">
+      <div class="hero-orb orb1"></div>
+      <div class="hero-orb orb2"></div>
+      <div class="hero-orb orb3"></div>
+      <div class="petals-container" id="petals"></div>
+    </div>
+
+    <div class="cake-scene" id="cakeScene">
+      <div class="cake-glow"></div>
+      <svg class="cake-svg" viewBox="0 0 220 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="110" cy="228" rx="80" ry="8" fill="rgba(0,0,0,.12)"/>
+        <rect x="22" y="160" width="176" height="64" rx="10" fill="#e8a0b0"/>
+        <rect x="22" y="160" width="176" height="20" rx="6" fill="#f5c8d5"/>
+        <rect x="46"  y="165" width="9" height="57" rx="3" fill="rgba(255,255,255,.22)"/>
+        <rect x="74"  y="165" width="9" height="57" rx="3" fill="rgba(255,255,255,.22)"/>
+        <rect x="102" y="165" width="9" height="57" rx="3" fill="rgba(255,255,255,.22)"/>
+        <rect x="130" y="165" width="9" height="57" rx="3" fill="rgba(255,255,255,.22)"/>
+        <rect x="158" y="165" width="9" height="57" rx="3" fill="rgba(255,255,255,.22)"/>
+        <path d="M22 178 Q36 170 50 180 Q64 190 78 178 Q92 166 106 178 Q120 190 134 178 Q148 166 162 178 Q176 190 198 178 L198 184 Q176 196 162 184 Q148 172 134 184 Q120 196 106 184 Q92 172 78 184 Q64 196 50 184 Q36 172 22 184Z" fill="#fdeef3"/>
+        <rect x="46" y="104" width="128" height="60" rx="8" fill="#c5b8e8"/>
+        <rect x="46" y="104" width="128" height="18" rx="5" fill="#ddd3f5"/>
+        <circle cx="82"  cy="130" r="5" fill="rgba(255,255,255,.35)"/>
+        <circle cx="110" cy="138" r="4" fill="rgba(255,255,255,.3)"/>
+        <circle cx="138" cy="128" r="5" fill="rgba(255,255,255,.35)"/>
+        <circle cx="68"  cy="140" r="3" fill="rgba(255,255,255,.25)"/>
+        <circle cx="152" cy="136" r="3" fill="rgba(255,255,255,.25)"/>
+        <path d="M46 120 Q58 112 70 122 Q82 132 94 120 Q106 108 118 120 Q130 132 142 120 Q154 108 166 120 Q178 132 174 120 L174 126 Q162 138 150 126 Q138 114 126 126 Q114 138 102 126 Q90 114 78 126 Q66 138 54 126 Q42 114 46 126Z" fill="#fdeef3"/>
+        <rect x="72" y="56" width="76" height="52" rx="7" fill="#f2c4a0"/>
+        <rect x="72" y="56" width="76" height="16" rx="5" fill="#fce0c8"/>
+        <text x="94"  y="88" font-size="13" fill="rgba(255,255,255,.45)">♡</text>
+        <text x="118" y="84" font-size="10" fill="rgba(255,255,255,.38)">♡</text>
+        <path d="M72 70 Q80 62 88 72 Q96 82 104 70 Q112 58 120 70 Q128 82 136 70 Q144 58 148 70 L148 76 Q140 88 132 76 Q124 64 116 76 Q108 88 100 76 Q92 64 84 76 Q76 88 72 76Z" fill="#fdeef3"/>
+
+        <rect x="86" y="34" width="10" height="26" rx="3" fill="#f5c8d5"/>
+        <rect x="87" y="35" width="4" height="24" rx="1.5" fill="rgba(255,255,255,.32)"/>
+        <g class="candle-flame flame1">
+          <ellipse cx="91" cy="27" rx="5.5" ry="9" fill="#ffdd57"/>
+          <ellipse cx="91" cy="29" rx="3.5" ry="6" fill="#ffaa00"/>
+          <ellipse cx="91" cy="31" rx="2" ry="3" fill="white" opacity=".75"/>
+          <ellipse cx="91" cy="25" rx="2" ry="3" fill="#ffe082" opacity=".6"/>
+        </g>
+
+        <rect x="105" y="30" width="10" height="28" rx="3" fill="#c5b8e8"/>
+        <rect x="106" y="31" width="4" height="26" rx="1.5" fill="rgba(255,255,255,.32)"/>
+        <g class="candle-flame flame2">
+          <ellipse cx="110" cy="23" rx="5.5" ry="9" fill="#ff9f43"/>
+          <ellipse cx="110" cy="25" rx="3.5" ry="6" fill="#ff6b6b"/>
+          <ellipse cx="110" cy="27" rx="2" ry="3" fill="white" opacity=".75"/>
+          <ellipse cx="110" cy="21" rx="2" ry="3" fill="#ffd6a0" opacity=".6"/>
+        </g>
+
+        <rect x="124" y="36" width="10" height="24" rx="3" fill="#f2c4a0"/>
+        <rect x="125" y="37" width="4" height="22" rx="1.5" fill="rgba(255,255,255,.32)"/>
+        <g class="candle-flame flame3">
+          <ellipse cx="129" cy="29" rx="5.5" ry="9" fill="#ffd32a"/>
+          <ellipse cx="129" cy="31" rx="3.5" ry="6" fill="#ffaa00"/>
+          <ellipse cx="129" cy="33" rx="2" ry="3" fill="white" opacity=".75"/>
+          <ellipse cx="129" cy="27" rx="2" ry="3" fill="#fff9c4" opacity=".6"/>
+        </g>
+
+        <rect x="32"  y="175" width="7" height="2.5" rx="1.2" fill="#ffdd57" transform="rotate(40 32 175)"/>
+        <rect x="172" y="182" width="7" height="2.5" rx="1.2" fill="#f2c4a0" transform="rotate(-30 172 182)"/>
+        <rect x="50"  y="200" width="6" height="2.5" rx="1.2" fill="#c5b8e8" transform="rotate(20 50 200)"/>
+        <rect x="155" y="205" width="6" height="2.5" rx="1.2" fill="#f5c8d5" transform="rotate(-50 155 205)"/>
+        <rect x="85"  y="212" width="7" height="2.5" rx="1.2" fill="#e8a0b0" transform="rotate(60 85 212)"/>
+        <rect x="125" y="210" width="6" height="2.5" rx="1.2" fill="#b3d9f0" transform="rotate(-20 125 210)"/>
+      </svg>
+    </div>
+
+    <div class="page1-content">
+      <div class="page1-label">Untuk Orang Spesial</div>
+      <h1 class="page1-title">Happy<br><em>Birthday</em></h1>
+      <div class="page1-divider">
+        <span class="divider-line"></span>
+        <span class="divider-icon">✦</span>
+        <span class="divider-line"></span>
+      </div>
+      <h2 class="page1-name" id="nama">JULITA SINTIA SARI</h2>
+      <p class="page1-sub">2 Juli · Hari yang Istimewa</p>
+      <button class="btn-primary" id="start">Buka Surprisemu <span>→</span></button>
+    </div>
+    <div class="scroll-hint">Geser untuk lanjut ↓</div>
+  </section>
+
+  <section class="page" id="page2">
+    <div class="page2-inner">
+      <div class="section-eyebrow">Album Kenangan</div>
+      <h2 class="section-title">Momen <em>Berharga</em> 📸</h2>
+      <p class="section-sub">Klik foto untuk melihat lebih dekat.</p>
+
+      <div class="polaroid-grid" id="polaroidGrid"></div>
+    </div>
+
+    <div class="lightbox" id="lightbox">
+      <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+      <div class="lightbox-card">
+        <div class="lightbox-photo-wrap">
+          <img id="lightboxImg" src="" alt="">
+        </div>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+        <button class="lightbox-prev" id="lightboxPrev">‹</button>
+        <button class="lightbox-next" id="lightboxNext">›</button>
+        <button class="lightbox-close" id="lightboxClose">✕</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="page3">
+    <div class="letter-bg"></div>
+    <div class="letter-petals" id="letterPetals"></div>
+    <div class="letter-container">
+      <div class="letter-paper">
+        <div class="letter-stamp">💌</div>
+        <div class="letter-header">
+          <div class="section-eyebrow">Surat Dariku</div>
+          <h2 class="letter-title">Untukmu <em id="nama2">Kamu</em></h2>
+        </div>
+        <div class="letter-body">
+          <p class="letter-greeting">Hai kamu,</p>
+          <p>Selamat ulang tahun. Semoga hari ini jadi awal dari banyak hal baik yang datang ke hidupmu. Semoga tahun ini kamu makin bahagia, makin sehat, dan semua doa yang kamu simpan pelan-pelan satu per satu terkabul.</p>
+          <p>Semoga setiap langkah yang kamu ambil selalu mengarah pada tempat terbaik.Semoga setiap harapan menemukan jalannya, dan setiap musim dalam hidupmu dipenuhi cerita yang layak dikenang.</p>
+          <p class="letter-closing">Dengan tulus,<br><em>seseorang yang selalu mendoakanmu ❤️</em></p>
+        </div>
+        <div class="letter-wax">✦</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="page4">
+    <div class="cal-bg"></div>
+    <div class="cal-content">
+      <div class="section-eyebrow">Hari Istimewa</div>
+      <h2 class="section-title">Tanggal <em>Spesialmu</em> 📅</h2>
+
+      <div class="cal-card-row">
+        <div class="cal-card">
+          <div class="cal-month">Juli</div>
+          <div class="cal-day">02</div>
+          <div class="cal-year" id="birthdayYear">2026</div>
+          <div class="cal-badge">🎂 Ulang Tahunmu</div>
+        </div>
+
+        <div class="cal-card countdown-card">
+          <div class="cal-label">Hitung mundur ke ulang tahun berikutnya</div>
+          <div class="countdown-grid" id="timer">
+            <div class="countdown-unit"><span class="count-num" id="cDay">00</span><span class="count-label">Hari</span></div>
+            <div class="countdown-sep">:</div>
+            <div class="countdown-unit"><span class="count-num" id="cHour">00</span><span class="count-label">Jam</span></div>
+            <div class="countdown-sep">:</div>
+            <div class="countdown-unit"><span class="count-num" id="cMin">00</span><span class="count-label">Menit</span></div>
+            <div class="countdown-sep">:</div>
+            <div class="countdown-unit"><span class="count-num" id="cSec">00</span><span class="count-label">Detik</span></div>
+          </div>
+          <div class="cal-label" style="margin-top:12px" id="countdownText">Menuju 2 Juli 2026 🎉</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="page5">
+    <div class="surprise-bg">
+      <div class="surprise-orb orb1"></div>
+      <div class="surprise-orb orb2"></div>
+      <div class="surprise-orb orb3"></div>
+      <div id="fallingLayer"></div>
+    </div>
+    <div class="surprise-content">
+      <div class="surprise-icon">🎉</div>
+      <div class="section-eyebrow">Pesan Terakhir</div>
+      <h2 class="surprise-title">Selamat Ulang Tahun,<br><em id="nama3">Kamu</em> 🌹</h2>
+      <p class="surprise-text">Semoga di usia yang baru ini kamu selalu diberi kesehatan, kebahagiaan, dan ketenangan. Semoga semua yang sedang kamu usahakan berjalan lancar dan membawa hasil terbaik.</p>
+      <button class="btn-love" id="love"><span class="love-heart">❤️</span><span>A Special Day for You</span></button>
+
+      <div class="gift-wrap">
+        <div class="gift-box" id="giftBox">
+          <div class="gift-box-glow"></div>
+          <div class="gift-lid">🎀</div>
+          <div class="gift-body">🎁</div>
+        </div>
+        <p class="gift-hint">Pencet kotaknya, ada kejutan di dalam ✨</p>
+      </div>
+
+      <div class="surprise-footer"><p>Dibuat dengan ❤️ khusus untukmu · 2 Juli</p></div>
+    </div>
+  </section>
+
+  <div class="gift-modal" id="giftModal">
+    <div class="gift-modal-backdrop" id="giftModalBackdrop"></div>
+    <div class="gift-modal-card">
+      <button class="gift-modal-close" id="giftModalClose">✕</button>
+
+      <div class="gift-stage" id="stageSlideshow">
+        <div class="section-eyebrow">Kejutan 1 dari 2</div>
+        <h3 class="gift-stage-title">Sekilas <em>Kenangan</em> 🎞️</h3>
+        <div class="gift-slideshow">
+          <img id="giftSlideImg" src="" alt="">
+          <div class="gift-slideshow-caption" id="giftSlideCaption"></div>
+        </div>
+        <div class="gift-slide-dots" id="giftSlideDots"></div>
+        <button class="btn-primary" id="toQuizBtn">Lanjut ke Teka-teki <span>→</span></button>
+      </div>
+
+      <div class="gift-stage" id="stageQuiz" style="display:none">
+        <div class="section-eyebrow">Kejutan 2 dari 2</div>
+        <h3 class="gift-stage-title">Teka-teki <em>Kecil</em> 🧩</h3>
+        <div class="quiz-progress" id="quizProgress"></div>
+        <div class="quiz-question" id="quizQuestion"></div>
+        <div class="quiz-options" id="quizOptions"></div>
+        <div class="quiz-feedback" id="quizFeedback"></div>
+      </div>
+
+      <div class="gift-stage" id="stageReveal" style="display:none">
+        <div class="reveal-icon">🎉</div>
+        <h3 class="gift-stage-title">Selamat! <em>Kamu Berhasil</em> 💖</h3>
+        <p class="reveal-text" id="revealText"></p>
+        <button class="btn-love" id="closeRevealBtn"><span class="love-heart">❤️</span><span>Tutup dengan Cinta</span></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
